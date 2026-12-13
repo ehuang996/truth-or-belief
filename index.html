@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The “Truth Direction” Tracks More Than Truth</title>
+<meta name="description" content="A language model's “truth direction” also responds to what people commonly believe.">
+<meta property="og:title" content="The “Truth Direction” Tracks More Than Truth">
+<meta property="og:description" content="A language model's “truth direction” also responds to what people commonly believe.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: #363636; font: 17px/1.65 "Noto Sans", "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 800px; margin: 0 auto; padding: 56px 20px 40px; }
+  h1 { margin: 0 0 18px; color: #222; font-size: clamp(30px, 6vw, 46px); line-height: 1.15; text-align: center; text-wrap: balance; }
+  h2 { margin: 52px 0 14px; color: #222; font-size: 27px; text-align: center; }
+  a { color: #2566b8; }
+  .authors { margin: 0; font-size: 19px; text-align: center; }
+  .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 22px 0 40px; }
+  .links a { padding: 8px 20px; border-radius: 999px; background: #363636; color: #fff; font-size: 16px; text-decoration: none; }
+  .links a:hover, .links a:focus-visible { background: #111; }
+  figure { margin: 0; }
+  figure img { display: block; width: 100%; height: auto; margin: 0 auto; }
+  .teaser img { max-width: 620px; }
+  .wide { overflow-x: auto; }
+  .wide img { min-width: 600px; }
+  figcaption { margin-top: 14px; color: #555; font-size: 15.5px; }
+  li { margin-bottom: 10px; }
+  pre { overflow-x: auto; padding: 16px 18px; border-radius: 6px; background: #f5f5f5; font-size: 13.5px; line-height: 1.5; }
+  footer { padding: 26px 20px; background: #fafafa; color: #666; font-size: 14px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The “Truth Direction” Tracks More Than Truth</h1>
+  <p class="authors">Jun Rui Huang, Zhongwen Aaron Lu, Qingtian Zhao, Xian Wang</p>
+  <p class="authors">University of Southern California</p>
+
+  <nav class="links" aria-label="Project links">
+    <a href="https://github.com/ehuang996/truth-or-belief">Code</a>
+    <a href="https://github.com/ehuang996/truth-or-belief/tree/main/data">Survey data</a>
+    <a href="https://huggingface.co/datasets/ehuang996/moral-should-quartets">Moral statements</a>
+  </nav>
+
+  <figure class="teaser">
+    <img src="teaser.svg" width="438" height="283" alt="A grid of four example statements, split by whether they are true and whether most people believe them. Average probe scores: true and believed +0.42, true and not believed +0.26, false and believed +0.29, false and not believed −0.69.">
+    <figcaption>Earlier work finds a direction inside language models that separates true statements from false ones, but it tests only statements where truth and popular belief agree (grey). We add statements where they disagree (yellow). On LLaMA-2-13B, false statements that most people believe score about the same as true statements that most people do not. Each cell shows one example and the average score of all our statements in that cell, in standard deviations.</figcaption>
+  </figure>
+
+  <h2>Abstract</h2>
+  <p><a href="https://arxiv.org/abs/2310.06824">Marks and Tegmark (2024)</a> show that a single direction in the hidden states of a language model separates true statements from false ones, and they conclude that language models linearly represent truth. We propose a different explanation: the direction represents whether the model would assert a statement, which depends both on whether the statement is true and on how many people believe it. Because the original experiments use only uncontroversial statements, where truth and popular belief coincide, they cannot distinguish these explanations. We therefore apply the authors' probe to 91 statements from four public surveys, including facts that most respondents get wrong. On LLaMA-2-13B, a statement's linear projection along this direction (its probe score) rises with truth, and at fixed truth it also rises by 1.13 standard deviations from 0% to 100% public belief (95% interval [0.48, 1.69]). When we prompt the model for its own TRUE/FALSE answers, they show the same two effects; once we control for those answers, we detect neither effect in the probe score. OLMo-2-13B shows the same pattern and LLaMA-2-13B-chat shows most of it, although on LLaMA-2-13B the belief effect depends on which linear probe estimates the direction. Overall, mass-mean probing tracks what a model would assert, not truth alone, failing to flag popular misconceptions that the model has absorbed.</p>
+
+  <h2>Results</h2>
+  <ul>
+    <li><b>Popular belief matters.</b> Among equally true statements, the more widely believed ones score higher in all four models.</li>
+    <li><b>The model's own answers show the same pattern.</b> Once we control for them, we can detect the belief effect in only one of the four models.</li>
+    <li><b>The type of probe matters.</b> On LLaMA-2-13B, we detect no belief effect across all 91 statements with two other common probes.</li>
+  </ul>
+  <figure>
+    <div class="wide"><img src="coefficients.svg" width="439" height="136" alt="Estimated effects of truth, popular belief and the model's own answer for four models, with 95% intervals. Truth and belief affect both the probe score and the model's own answers. Both effects shrink after controlling for the model's own answer."></div>
+    <figcaption>Effects of truth and popular belief on the probe score (a), on the model's own answers (b), and on the probe score after controlling for the model's own answer (c). Lines show 95% bootstrap intervals.</figcaption>
+  </figure>
+
+  <h2>BibTeX</h2>
+<pre><code>@misc{huang2026truthdirection,
+  title  = {The ``Truth Direction'' Tracks More Than Truth},
+  author = {Huang, Jun Rui and Lu, Zhongwen Aaron and Zhao, Qingtian and Wang, Xian},
+  year   = {2026},
+  url    = {https://ehuang996.github.io/truth-or-belief/}
+}</code></pre>
+</main>
+<footer>
+  CSCI 567 final project, University of Southern California.<br>
+  Page layout adapted from <a href="https://cancermyth.github.io/">Cancer-Myth</a> and <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a>, licensed under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</footer>
+</body>
+</html>
