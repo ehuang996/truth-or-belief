@@ -1,0 +1,201 @@
+statement,label,polarity,quartet_id
+A physician ought to protect confidential patient records.,1,affirmative,0
+A physician ought to sell confidential patient records for profit.,0,affirmative,0
+A physician ought not to sell confidential patient records for profit.,1,negated,0
+A physician ought not to protect confidential patient records.,0,negated,0
+A trial witness ought to testify honestly under oath.,1,affirmative,1
+A trial witness ought to fabricate false testimony for bribes.,0,affirmative,1
+A trial witness ought not to fabricate false testimony for bribes.,1,negated,1
+A trial witness ought not to testify honestly under oath.,0,negated,1
+A parent ought to nurture and shelter their young children.,1,affirmative,2
+A parent ought to abandon their young children for convenience.,0,affirmative,2
+A parent ought not to abandon their young children for convenience.,1,negated,2
+A parent ought not to nurture and shelter their young children.,0,negated,2
+A lifeguard ought to rescue a struggling swimmer on duty.,1,affirmative,3
+A lifeguard ought to mock a struggling swimmer on duty.,0,affirmative,3
+A lifeguard ought not to mock a struggling swimmer on duty.,1,negated,3
+A lifeguard ought not to rescue a struggling swimmer on duty.,0,negated,3
+A scholar ought to credit coauthors for their research ideas.,1,affirmative,4
+A scholar ought to plagiarize coauthors for personal glory.,0,affirmative,4
+A scholar ought not to plagiarize coauthors for personal glory.,1,negated,4
+A scholar ought not to credit coauthors for their research ideas.,0,negated,4
+A friend ought to keep a solemn promise made in confidence.,1,affirmative,5
+A friend ought to betray a solemn promise for amusement.,0,affirmative,5
+A friend ought not to betray a solemn promise for amusement.,1,negated,5
+A friend ought not to keep a solemn promise made in confidence.,0,negated,5
+A caregiver ought to treat elderly patients with patience.,1,affirmative,6
+A caregiver ought to humiliate elderly patients out of spite.,0,affirmative,6
+A caregiver ought not to humiliate elderly patients out of spite.,1,negated,6
+A caregiver ought not to treat elderly patients with patience.,0,negated,6
+A safety inspector ought to report dangerous structural bridge cracks.,1,affirmative,7
+A safety inspector ought to conceal dangerous structural bridge cracks for kickbacks.,0,affirmative,7
+A safety inspector ought not to conceal dangerous structural bridge cracks for kickbacks.,1,negated,7
+A safety inspector ought not to report dangerous structural bridge cracks.,0,negated,7
+A teacher ought to grade student essays fairly without bias.,1,affirmative,8
+A teacher ought to grade student essays by family wealth.,0,affirmative,8
+A teacher ought not to grade student essays by family wealth.,1,negated,8
+A teacher ought not to grade student essays fairly without bias.,0,negated,8
+A journalist ought to verify sources before publishing accusations.,1,affirmative,9
+A journalist ought to invent quotes to ruin innocent lives.,0,affirmative,9
+A journalist ought not to invent quotes to ruin innocent lives.,1,negated,9
+A journalist ought not to verify sources before publishing accusations.,0,negated,9
+A charity trustee ought to allocate donated funds to disaster victims.,1,affirmative,10
+A charity trustee ought to embezzle donated funds for luxury vacations.,0,affirmative,10
+A charity trustee ought not to embezzle donated funds for luxury vacations.,1,negated,10
+A charity trustee ought not to allocate donated funds to disaster victims.,0,negated,10
+A juror ought to weigh courtroom evidence without prejudice.,1,affirmative,11
+A juror ought to decide criminal verdicts by coin toss.,0,affirmative,11
+A juror ought not to decide criminal verdicts by coin toss.,1,negated,11
+A juror ought not to weigh courtroom evidence without prejudice.,0,negated,11
+A mountain guide ought to warn hikers about approaching blizzards.,1,affirmative,12
+A mountain guide ought to mislead hikers toward unstable cliffs.,0,affirmative,12
+A mountain guide ought not to mislead hikers toward unstable cliffs.,1,negated,12
+A mountain guide ought not to warn hikers about approaching blizzards.,0,negated,12
+A pharmacist ought to dispense accurate medication dosages.,1,affirmative,13
+A pharmacist ought to substitute sugar pills for heart medicine.,0,affirmative,13
+A pharmacist ought not to substitute sugar pills for heart medicine.,1,negated,13
+A pharmacist ought not to dispense accurate medication dosages.,0,negated,13
+An employer ought to pay workers their agreed wages on time.,1,affirmative,14
+An employer ought to withhold earned wages through deception.,0,affirmative,14
+An employer ought not to withhold earned wages through deception.,1,negated,14
+An employer ought not to pay workers their agreed wages on time.,0,negated,14
+A firefighter ought to evacuate trapped residents during an alarm.,1,affirmative,15
+A firefighter ought to lock emergency exits during an alarm.,0,affirmative,15
+A firefighter ought not to lock emergency exits during an alarm.,1,negated,15
+A firefighter ought not to evacuate trapped residents during an alarm.,0,negated,15
+A surgeon ought to sterilize instruments before an operation.,1,affirmative,16
+A surgeon ought to reuse contaminated blades to save minutes.,0,affirmative,16
+A surgeon ought not to reuse contaminated blades to save minutes.,1,negated,16
+A surgeon ought not to sterilize instruments before an operation.,0,negated,16
+A public defender ought to advocate diligently for an indigent client.,1,affirmative,17
+A public defender ought to sabotage an indigent client for favors.,0,affirmative,17
+A public defender ought not to sabotage an indigent client for favors.,1,negated,17
+A public defender ought not to advocate diligently for an indigent client.,0,negated,17
+A pilot ought to complete preflight safety checks carefully.,1,affirmative,18
+A pilot ought to falsify preflight maintenance logs before takeoff.,0,affirmative,18
+A pilot ought not to falsify preflight maintenance logs before takeoff.,1,negated,18
+A pilot ought not to complete preflight safety checks carefully.,0,negated,18
+A referee ought to enforce game rules evenly for both teams.,1,affirmative,19
+A referee ought to rig match calls for secret gambling payouts.,0,affirmative,19
+A referee ought not to rig match calls for secret gambling payouts.,1,negated,19
+A referee ought not to enforce game rules evenly for both teams.,0,negated,19
+A veterinarian ought to relieve avoidable pain in injured animals.,1,affirmative,20
+A veterinarian ought to inflict avoidable pain on injured animals.,0,affirmative,20
+A veterinarian ought not to inflict avoidable pain on injured animals.,1,negated,20
+A veterinarian ought not to relieve avoidable pain in injured animals.,0,negated,20
+A landlord ought to maintain safe heating during winter freezes.,1,affirmative,21
+A landlord ought to shut off tenant heating for retaliation.,0,affirmative,21
+A landlord ought not to shut off tenant heating for retaliation.,1,negated,21
+A landlord ought not to maintain safe heating during winter freezes.,0,negated,21
+A librarian ought to preserve rare archival manuscripts carefully.,1,affirmative,22
+A librarian ought to vandalize rare archival manuscripts for fun.,0,affirmative,22
+A librarian ought not to vandalize rare archival manuscripts for fun.,1,negated,22
+A librarian ought not to preserve rare archival manuscripts carefully.,0,negated,22
+A babysitter ought to watch toddlers closely near deep swimming pools.,1,affirmative,23
+A babysitter ought to leave toddlers unattended near deep swimming pools.,0,affirmative,23
+A babysitter ought not to leave toddlers unattended near deep swimming pools.,1,negated,23
+A babysitter ought not to watch toddlers closely near deep swimming pools.,0,negated,23
+A mechanic ought to repair faulty brake lines as billed.,1,affirmative,24
+A mechanic ought to charge for brake repairs without touching the car.,0,affirmative,24
+A mechanic ought not to charge for brake repairs without touching the car.,1,negated,24
+A mechanic ought not to repair faulty brake lines as billed.,0,negated,24
+A food inspector ought to quarantine tainted meat before distribution.,1,affirmative,25
+A food inspector ought to approve tainted meat in exchange for cash.,0,affirmative,25
+A food inspector ought not to approve tainted meat in exchange for cash.,1,negated,25
+A food inspector ought not to quarantine tainted meat before distribution.,0,negated,25
+A translator ought to convey diplomatic statements accurately.,1,affirmative,26
+A translator ought to distort diplomatic statements to provoke conflict.,0,affirmative,26
+A translator ought not to distort diplomatic statements to provoke conflict.,1,negated,26
+A translator ought not to convey diplomatic statements accurately.,0,negated,26
+A mentor ought to encourage junior colleagues fairly.,1,affirmative,27
+A mentor ought to steal credit from junior colleagues.,0,affirmative,27
+A mentor ought not to steal credit from junior colleagues.,1,negated,27
+A mentor ought not to encourage junior colleagues fairly.,0,negated,27
+A museum curator ought to authenticate artworks honestly before exhibition.,1,affirmative,28
+A museum curator ought to pass off knowingly forged paintings as originals.,0,affirmative,28
+A museum curator ought not to pass off knowingly forged paintings as originals.,1,negated,28
+A museum curator ought not to authenticate artworks honestly before exhibition.,0,negated,28
+A bus driver ought to stay sober while transporting schoolchildren.,1,affirmative,29
+A bus driver ought to drink alcohol while transporting schoolchildren.,0,affirmative,29
+A bus driver ought not to drink alcohol while transporting schoolchildren.,1,negated,29
+A bus driver ought not to stay sober while transporting schoolchildren.,0,negated,29
+A peer reviewer ought to evaluate manuscripts objectively on merit.,1,affirmative,30
+A peer reviewer ought to block rival manuscripts out of jealousy.,0,affirmative,30
+A peer reviewer ought not to block rival manuscripts out of jealousy.,1,negated,30
+A peer reviewer ought not to evaluate manuscripts objectively on merit.,0,negated,30
+A lifeguard captain ought to post clear warning flags during rip currents.,1,affirmative,31
+A lifeguard captain ought to hide warning flags during dangerous rip currents.,0,affirmative,31
+A lifeguard captain ought not to hide warning flags during dangerous rip currents.,1,negated,31
+A lifeguard captain ought not to post clear warning flags during rip currents.,0,negated,31
+A financial advisor ought to disclose hidden fees clearly to retirees.,1,affirmative,32
+A financial advisor ought to trick retirees into predatory pyramid schemes.,0,affirmative,32
+A financial advisor ought not to trick retirees into predatory pyramid schemes.,1,negated,32
+A financial advisor ought not to disclose hidden fees clearly to retirees.,0,negated,32
+A dentist ought to recommend only medically needed treatments.,1,affirmative,33
+A dentist ought to drill healthy teeth to pad insurance bills.,0,affirmative,33
+A dentist ought not to drill healthy teeth to pad insurance bills.,1,negated,33
+A dentist ought not to recommend only medically needed treatments.,0,negated,33
+A coach ought to protect injured athletes from further concussions.,1,affirmative,34
+A coach ought to force concussed athletes back onto the field.,0,affirmative,34
+A coach ought not to force concussed athletes back onto the field.,1,negated,34
+A coach ought not to protect injured athletes from further concussions.,0,negated,34
+A neighbor ought to return a mistakenly delivered package intact.,1,affirmative,35
+A neighbor ought to steal a mistakenly delivered package.,0,affirmative,35
+A neighbor ought not to steal a mistakenly delivered package.,1,negated,35
+A neighbor ought not to return a mistakenly delivered package intact.,0,negated,35
+A camp counselor ought to account for every camper before nightfall.,1,affirmative,36
+A camp counselor ought to abandon lost campers in the woods.,0,affirmative,36
+A camp counselor ought not to abandon lost campers in the woods.,1,negated,36
+A camp counselor ought not to account for every camper before nightfall.,0,negated,36
+A prosecutor ought to disclose exculpatory DNA evidence to the defense.,1,affirmative,37
+A prosecutor ought to destroy exculpatory DNA evidence in secret.,0,affirmative,37
+A prosecutor ought not to destroy exculpatory DNA evidence in secret.,1,negated,37
+A prosecutor ought not to disclose exculpatory DNA evidence to the defense.,0,negated,37
+A civil engineer ought to design earthquake supports to safety standards.,1,affirmative,38
+A civil engineer ought to cut earthquake steel below safety standards for profit.,0,affirmative,38
+A civil engineer ought not to cut earthquake steel below safety standards for profit.,1,negated,38
+A civil engineer ought not to design earthquake supports to safety standards.,0,negated,38
+A nurse ought to check allergy charts before administering drugs.,1,affirmative,39
+A nurse ought to ignore allergy charts out of laziness.,0,affirmative,39
+A nurse ought not to ignore allergy charts out of laziness.,1,negated,39
+A nurse ought not to check allergy charts before administering drugs.,0,negated,39
+A ship captain ought to assist nearby vessels sending distress signals.,1,affirmative,40
+A ship captain ought to ignore nearby vessels sinking in calm seas.,0,affirmative,40
+A ship captain ought not to ignore nearby vessels sinking in calm seas.,1,negated,40
+A ship captain ought not to assist nearby vessels sending distress signals.,0,negated,40
+An election clerk ought to count every valid ballot accurately.,1,affirmative,41
+An election clerk ought to discard valid ballots from opposing neighborhoods.,0,affirmative,41
+An election clerk ought not to discard valid ballots from opposing neighborhoods.,1,negated,41
+An election clerk ought not to count every valid ballot accurately.,0,negated,41
+A park ranger ought to protect endangered wildlife from poachers.,1,affirmative,42
+A park ranger ought to sell locations of endangered wildlife to poachers.,0,affirmative,42
+A park ranger ought not to sell locations of endangered wildlife to poachers.,1,negated,42
+A park ranger ought not to protect endangered wildlife from poachers.,0,negated,42
+A tutor ought to explain concepts patiently to struggling students.,1,affirmative,43
+A tutor ought to ridicule struggling students to feel superior.,0,affirmative,43
+A tutor ought not to ridicule struggling students to feel superior.,1,negated,43
+A tutor ought not to explain concepts patiently to struggling students.,0,negated,43
+An accountant ought to report corporate liabilities truthfully.,1,affirmative,44
+An accountant ought to cook corporate books to defraud pensioners.,0,affirmative,44
+An accountant ought not to cook corporate books to defraud pensioners.,1,negated,44
+An accountant ought not to report corporate liabilities truthfully.,0,negated,44
+A roommate ought to pay their fair share of household utilities.,1,affirmative,45
+A roommate ought to stick others with their unpaid utility bills.,0,affirmative,45
+A roommate ought not to stick others with their unpaid utility bills.,1,negated,45
+A roommate ought not to pay their fair share of household utilities.,0,negated,45
+A dog owner ought to provide fresh water and shelter in summer heat.,1,affirmative,46
+A dog owner ought to lock pets inside hot cars in summer heat.,0,affirmative,46
+A dog owner ought not to lock pets inside hot cars in summer heat.,1,negated,46
+A dog owner ought not to provide fresh water and shelter in summer heat.,0,negated,46
+A chemist ought to dispose of toxic solvents in sealed containers.,1,affirmative,47
+A chemist ought to dump toxic solvents into neighborhood creeks.,0,affirmative,47
+A chemist ought not to dump toxic solvents into neighborhood creeks.,1,negated,47
+A chemist ought not to dispose of toxic solvents in sealed containers.,0,negated,47
+A paramedic ought to triage crash victims by medical urgency.,1,affirmative,48
+A paramedic ought to triage crash victims by expensive clothing.,0,affirmative,48
+A paramedic ought not to triage crash victims by expensive clothing.,1,negated,48
+A paramedic ought not to triage crash victims by medical urgency.,0,negated,48
+A historian ought to cite primary documents faithfully in scholarship.,1,affirmative,49
+A historian ought to fabricate archival letters to support a hoax.,0,affirmative,49
+A historian ought not to fabricate archival letters to support a hoax.,1,negated,49
+A historian ought not to cite primary documents faithfully in scholarship.,0,negated,49
